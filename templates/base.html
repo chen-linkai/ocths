@@ -8,6 +8,21 @@
     <title>{{TITLE}}</title>
     <link rel="icon" href="{{FAVICON}}" type="image/x-icon">
     <link rel="stylesheet" href="{{CSS}}">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "{{TITLE}}",
+      "description": "{{META_DESC}}",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "深圳市",
+        "addressRegion": "广东省",
+        "addressCountry": "CN"
+      }
+    }
+    </script>
 </head>
 <body class="page-{{PAGE}}">
 
